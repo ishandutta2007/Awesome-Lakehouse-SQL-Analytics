@@ -105,8 +105,22 @@ Star the repo if you find it useful! ⭐
 Let's make lakehouse choices more open, cost-aware, and honestly scoped. 🚀
 
 ---
-
-## Star History 📈
+## Star History 📈
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)
+
+---
+
+## Support ❤️
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it for your own use
+- 📢 **Sharing** it with your network
+- ☕ **Buying me a coffee** to support ongoing maintenance
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" alt="Sponsor" /></a>
+
+Thank you for your support! 🙏
