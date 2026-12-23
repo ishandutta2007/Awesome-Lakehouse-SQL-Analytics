@@ -2,7 +2,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Lakehouse-SQL-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Lakehouse-SQL-Analytics/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Lakehouse-SQL-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Lakehouse-SQL-Analytics/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Lakehouse-SQL-Analytics?style=social)](https://github.com/ishandutta2007/Awesome-Lakehouse-SQL-Analytics/network/members)
 [![License](https://img.shields.io/github/license/ishandutta2007/Awesome-Lakehouse-SQL-Analytics?style=flat-square)](LICENSE)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-March%202026-blue?style=flat-square)]()
@@ -54,7 +54,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Open-Source GitHub Projects ⭐
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Trino](https://github.com/trinodb/trino)** | [![GitHub Repo stars](https://img.shields.io/github/stars/trinodb/trino?style=social)](https://github.com/trinodb/trino/stargazers) | Open-source distributed SQL query engine—queries Iceberg, Hive, relational databases, and lakehouse data without moving it. The engine behind Starburst Galaxy. |
 | **[Apache Iceberg](https://github.com/apache/iceberg)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apache/iceberg?style=social)](https://github.com/apache/iceberg/stargazers) | Open table format for huge analytic tables—de facto lakehouse standard with specs for tabular format, indexes, REST catalog API, and views. |
@@ -72,7 +72,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[DataFusion](https://github.com/apache/datafusion)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apache/datafusion?style=social)](https://github.com/apache/datafusion/stargazers) | Extensible query engine in Rust—Arrow-native, SQL & DataFrame API. Best for embedding analytics in Rust/Python applications. |
 | **[Velox](https://github.com/facebookincubator/velox)** | [![GitHub Repo stars](https://img.shields.io/github/stars/facebookincubator/velox?style=social)](https://github.com/facebookincubator/velox/stargazers) | Composable execution engine in C++—used by Presto, Spark, Velox. Best for building custom high-performance query engines. |
 
-> **Sorting**: By GitHub stars (descending) — badges link to each repo's stargazers page
+> **Sorting**: By GitHub_Stars (descending) — badges link to each repo's stargazers page
 
 ---
 
@@ -105,7 +105,8 @@ Star the repo if you find it useful! ⭐
 Let's make lakehouse choices more open, cost-aware, and honestly scoped. 🚀
 
 ---
-## Star History 📈
+
+## Star History 📈
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Lakehouse-SQL-Analytics&type=date&legend=top-left)
